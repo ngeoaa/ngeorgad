@@ -1,0 +1,139 @@
+/* === GLOBAL === */
+
+body {
+    background: linear-gradient(to bottom right, #f4f4f4, #e8e8e8);
+    font-family: "Verdana", sans-serif;
+    margin: 0;
+    padding: 40px 0;
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.card {
+    width: 80%;
+    max-width: 650px;
+    background: white;
+    padding: 28px 38px;
+    border-radius: 14px;
+    margin: auto;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.18);
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.22);
+}
+
+.title {
+    font-size: 35px;
+    letter-spacing: 1px;
+}
+
+/* === DIVIDER === */
+
+.divider {
+    height: 1px;
+    width: 100%;
+    background: #ddd;
+    margin: 25px 0;
+    opacity: 0.7;
+}
+
+h2 {
+    text-align: left;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+/* === BIO === */
+
+.bio {
+    font-size: 16px;
+    color: #444;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+/* === LINKS === */
+
+.links {
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    margin-bottom: 30px;
+}
+
+.links a {
+    font-size: 15px;
+    text-decoration: none;
+    color: #1772d0;
+    font-weight: bold;
+    transition: 0.25s ease;
+    padding: 6px 10px;
+    border-radius: 8px;
+}
+
+.links a:hover {
+    background: #eef6ff;
+    color: #0c63b3;
+    transform: translateY(-2px);
+}
+
+.icon-small {
+    width: 18px;
+    margin-right: 6px;
+    vertical-align: middle;
+}
+
+/* === PROJECTS === */
+
+.projects {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.project-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: black;
+    background: #fafafa;
+    transition: 0.25s ease;
+}
+
+.project-card:hover {
+    background: #f1f1f1;
+    border-color: #bdbdbd;
+    transform: translateX(4px);
+}
+
+.project-icon {
+    width: 35px;
+}
+
+/* === LISTS === */
+
+.section-list {
+    text-align: left;
+    list-style: none;
+    padding: 0;
+    margin-top: 0;
+}
+
+.section-list li {
+    margin-bottom: 8px;
+    font-size: 15px;
+}
